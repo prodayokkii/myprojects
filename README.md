@@ -25,6 +25,7 @@ or have completed.
 | Synthetic recovery | Encrypted recovery fixture tested, including independent-process restore and fail-closed cases; not a production backup or recovery system |
 | Backend cutover / rollback | Isolated fixture tested with synthetic state; no live service change |
 | Client compatibility | Six isolated backend compatibility fixture tests passed; client runtimes and supported combinations remain unverified |
+| Local Ubuntu staging | Service boot and reboot verified with authenticated health and revision checks; no live deployment |
 
 **BlackArch Integration:** Paused; integration unverified.
 
