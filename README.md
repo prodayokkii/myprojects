@@ -22,13 +22,9 @@ or have completed.
 
 | Component | Status |
 |-----------|--------|
-| Build | Development / Testing |
-| Architecture | WSL2 |
-| AI Core | Under Development |
-| Autonomous Execution | In Progress |
-| Self-Improvement | In Progress |
-| Windows Integration | In Progress |
-| Kali Linux Integration | Planned |
+| Synthetic recovery | Encrypted recovery fixture tested, including independent-process restore and fail-closed cases; not a production backup or recovery system |
+| Backend cutover / rollback | Isolated fixture tested with synthetic state; no live service change |
+| Client compatibility | Six isolated backend compatibility fixture tests passed; client runtimes and supported combinations remain unverified |
 
 ### Project Overview
 
