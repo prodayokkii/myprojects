@@ -26,6 +26,8 @@ or have completed.
 | Backend cutover / rollback | Isolated fixture tested with synthetic state; no live service change |
 | Client compatibility | Six isolated backend compatibility fixture tests passed; client runtimes and supported combinations remain unverified |
 
+**BlackArch Integration:** Paused; integration unverified.
+
 ### Project Overview
 
 Kalen is an independently developed AI ecosystem designed
