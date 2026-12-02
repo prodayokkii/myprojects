@@ -23,7 +23,7 @@ or have completed.
 | Component | Status |
 |-----------|--------|
 | Synthetic recovery | Encrypted recovery fixture tested, including independent-process restore and fail-closed cases; not a production backup or recovery system |
-| Backend cutover / rollback | Isolated fixture tested with synthetic state; no live service change |
+| Backend cutover / rollback | Isolated fixture tested with synthetic state; synthetic release switch and cross-version application restore and rollback tested from an original snapshot; no live service change |
 | Client compatibility | Six isolated backend compatibility fixture tests passed; client runtimes and supported combinations remain unverified |
 | Local Ubuntu staging | Service boot and reboot verified with authenticated health and revision checks; no live deployment |
 | Local staging inference | Isolated CPU inference exercised with explicit model selection and fail-closed behavior; no production deployment |
