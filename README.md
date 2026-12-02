@@ -41,6 +41,36 @@ multi-agent collaboration, and continuous improvement.
 The project tracks verified progress, current development,
 and future milestones in its official roadmap.
 
+---
+
+## 💻 KalenOS
+
+**Windows familiarity. Arch freedom. Kalen intelligence.**
+
+### Development Status
+
+| Component | Status |
+|-----------|--------|
+| Project foundation | Private repository, README and canonical roadmap established |
+| Arch Linux / KDE Plasma desktop | Planned |
+| Integrated AI search and live voice chat | Planned |
+| BlackArch cybersecurity toolkit | Planned; integration unverified |
+| Offline portable edition | Planned |
+| Kalen Prime synchronization | Planned |
+| Custom cyberdeck and handheld editions | Planned |
+
+### Project Overview
+
+KalenOS is an offline-first, AI-native operating system project built around Arch Linux and the shared Project Kalen core. It aims to combine a Windows 10 Cortana-inspired desktop, familiar taskbar and Start menu, integrated AI search and a dedicated live-chat assistant with local intelligence, encrypted memory and authorized cybersecurity tooling.
+
+The project targets conventional computers, bootable USB/SSD installations, custom laptop-sized cyberdecks and compact handheld devices.
+
+### Development Roadmap
+
+The private KalenOS repository maintains its own canonical roadmap, covering desktop development, native AI integration, offline operation, secure synchronization and hardware development. No bootable release or hardware prototype has been verified yet.
+
+---
+
 **Developer:** prod.ayokkii
 
 **Copyright © 2026**
