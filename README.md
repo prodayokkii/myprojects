@@ -26,6 +26,7 @@ or have completed.
 | Backend cutover / rollback | Isolated fixture tested with synthetic state; no live service change |
 | Client compatibility | Six isolated backend compatibility fixture tests passed; client runtimes and supported combinations remain unverified |
 | Local Ubuntu staging | Service boot and reboot verified with authenticated health and revision checks; no live deployment |
+| Local staging inference | Isolated CPU inference exercised with explicit model selection and fail-closed behavior; no production deployment |
 
 **BlackArch Integration:** Paused; integration unverified.
 
